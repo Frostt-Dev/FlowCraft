@@ -1,0 +1,14 @@
+{
+  "scripts": {
+    "docker:up": "docker compose up -d",
+    "docker:down": "docker compose down",
+    "dev:worker": "npm --prefix worker run dev",
+    "dev:server": "npm --prefix server run dev",
+    "dev:web": "npm --prefix web run dev",
+    "dev:all": "concurrently \"npm run dev:worker\" \"npm run dev:server\" \"npm run dev:web\"",
+    "dev:backend": "concurrently \"npm run dev:worker\" \"npm run dev:server\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "worker",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "tsx watch index.ts",
+    "start": "tsx index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/axios": "^0.14.4",
+    "@types/node": "^22.0.0",
+    "@types/redis": "^4.0.11",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  },
+  "dependencies": {
+    "@langchain/core": "^0.3.77",
+    "@langchain/google-genai": "^0.2.18",
+    "@langchain/langgraph": "^0.4.9",
+    "axios": "^1.12.2",
+    "dotenv": "^16.4.7",
+    "mongodb": "^7.10.1",
+    "redis": "^5.8.2",
+    "resend": "^6.1.0"
+  }
+}
